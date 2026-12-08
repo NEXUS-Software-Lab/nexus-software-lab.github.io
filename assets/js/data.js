@@ -221,6 +221,7 @@ window.NEXUS_DATA = {
       ],
       "award": "Direct Acceptance Rate: 5.0% (119/2,375)",
       "type": "Conference",
+      "paper": "/papers/icse2027-false-assurance.pdf",
       "citation": "@inproceedings{ChampieElish2027FalseAssurance,\n  author    = {Joyce Champie and Karim Elish},\n  title     = {When LLMs Say Secure: An Empirical Study of False Assurance in Android Vulnerability Detection},\n  booktitle = {49th IEEE/ACM International Conference on Software Engineering (ICSE)},\n  year      = {2027}\n}"
     },
     {
