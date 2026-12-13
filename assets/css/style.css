@@ -175,7 +175,7 @@ select:focus-visible {
 }
 
 .hero h1 {
-  font-size: clamp(1.95rem, 3.2vw, 3rem);
+  font-size: clamp(2.1rem, 3.5vw, 3.25rem);
   line-height: 1.01;
   letter-spacing: -.045em;
   color: var(--navy);
